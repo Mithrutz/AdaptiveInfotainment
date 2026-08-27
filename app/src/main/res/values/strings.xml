@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Adaptive Infotainment</string>
+    <string name="label_current_speed">Current Speed</string>
+    <string name="label_speed_limit">Speed Limit</string>
+    <string name="btn_set_limit">Set Custom Limit</string>
+    <string name="alert_overspeed">⚠ OVERSPEED — SLOW DOWN</string>
+    <string name="unit_mph">MPH</string>
+    <string name="default_label">Default</string>
+    <string name="custom_label">Custom</string>
+</resources>
